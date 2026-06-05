@@ -6,6 +6,18 @@ RAGMind is a web crawling and dataset generation platform designed for Retrieval
 
 The system crawls websites, extracts meaningful content, removes duplicate information, classifies pages, chunks content into AI-friendly segments, and exports structured datasets ready for LLM workflows.
 
+
+## 📸 Live Dashboard Preview
+
+### Crawling Intelligence Dashboard
+![Dashboard](assets/screenshots/dashboard.png)
+
+### Active Crawl Process
+![Crawling](assets/screenshots/crawling.png)
+
+### Dataset Output
+![Output](assets/screenshots/sample-dataset.png)
+
 ---
 
 ## Features
