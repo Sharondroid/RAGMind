@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>RAGMind Dashboard</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>RAGMind</h2>
+        <p class="tag">AI Dataset Builder</p>
+
+        <div class="input-group">
+            <label>Website URL</label>
+            <input id="url" placeholder="https://example.com" />
+        </div>
+
+        <div class="input-group">
+            <label>Max Pages</label>
+            <input id="pages" type="number" value="10" />
+        </div>
+
+        <button onclick="startCrawl()">Start Crawl</button>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <div class="header">
+            <h1>Live Crawling Dashboard</h1>
+            <p>Real-time dataset generation pipeline</p>
+        </div>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Status</h3>
+                <div id="status">Idle</div>
+            </div>
+
+            <div class="card">
+                <h3>Pages Crawled</h3>
+                <div id="pages">0</div>
+            </div>
+
+            <div class="card">
+                <h3>Dataset Size</h3>
+                <div id="dataset">0</div>
+            </div>
+
+        </div>
+
+        <div class="graph-container">
+    <h3>Crawl Graph</h3>
+    <div id="graph"></div>
+</div>
+
+        <div class="log-box">
+            <h3>Live Logs</h3>
+            <pre id="logs"></pre>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>

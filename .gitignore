@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output files (VERY IMPORTANT)
+output/*.jsonl
+output/*.csv
+output/*.json
+
+# Playwright cache
+playwright/.local-browsers/
+
+# Logs
+*.log
