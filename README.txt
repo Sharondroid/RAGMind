@@ -149,7 +149,7 @@ playwright install
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/RAGMind.git
+git clone https://github.com/sharondroid/RAGMind.git
 
 cd RAGMind
 ```
