@@ -235,7 +235,12 @@ JSONL
   "source": {
     "url": "https://docs.stripe.com/payments",
     "title": "Payments",
-    "page_type": "docs"
+    "page_type": "docs",
+    "importance_score": 7,
+    "chunk": "",
+    "chunk_length": 500,
+    "content_length": 500,
+    "used_playwright": true
   }
 }
 ```
