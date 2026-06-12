@@ -230,17 +230,29 @@ JSONL
 
 ```json
 {
-  "id": 12,
-  "content": "Stripe supports...",
+  "id": 11,
+  "content": "AWS Cloud Practitioner Tutorial ... (full page text)",
+  "content_stats": {
+    "length": 1011,
+    "total_page_length": 1011
+  },
   "source": {
-    "url": "https://docs.stripe.com/payments",
-    "title": "Payments",
-    "page_type": "docs",
-    "importance_score": 7,
-    "chunk": "",
-    "chunk_length": 500,
-    "content_length": 500,
-    "used_playwright": true
+    "url": "https://www.w3schools.com/aws/index.php",
+    "title": "AWS Cloud Practitioner Tutorial",
+    "page_type": "pricing"
+  },
+  "chunk": {
+    "index": 0
+  },
+  "crawl": {
+    "used_playwright": false,
+    "priority_score": null,
+    "depth": null,
+    "is_duplicate": false
+  },
+  "enrichment": {
+    "keywords": ["cloud", "tutorial", "practitioner", "learn", "skills", "time", "overview", "services", "large", "content"],
+    "importance_score": 8
   }
 }
 ```
